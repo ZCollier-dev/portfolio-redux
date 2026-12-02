@@ -13,6 +13,14 @@ export default function Projects() {
       <ul className="proj-entries">
         <li>
           <Entry
+            projectName="Chat App"
+            projectLangs="CSS, JavaScript, EJS"
+            projectTechs="ExpressJS, MongoDB, WebSockets, BCrypt"
+            projectDesc="A chat app origianlly created as the Final Spring Project for both the Databases and Full-stack courses combined during the third semester of Keyin College's Software Development program. A program originally created by our team of three, credited tin the README.md file, transferred to a public repository by me. When started, connecting with different computers than the server allows each user to communicate with the others through text. The user interface communicates with the back-end, which sends and recieves data relating to messages and users from a MongoDB database in a live-updated, real-time application."
+            gitButtonLink="https://github.com/ZCollier-dev/chat-app" />
+        </li>
+        <li>
+          <Entry
             projectName="This Portfolio"
             projectLangs="HTML, CSS, TypeScript"
             projectTechs="Preact, GitHub Pages"
